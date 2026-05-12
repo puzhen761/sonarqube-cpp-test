@@ -1,0 +1,98 @@
+Tue May 12 14:10:55 2026: build-wrapper, version 6.77 (win-x86-64)
+Tue May 12 14:10:55 2026: isWow64: 0
+Tue May 12 14:10:55 2026: windows version: 10.0, service pack: 0.0, build number: 22631, product type: 1
+Tue May 12 14:10:55 2026: current directory: D:\downloadfile\sonarqube_test
+Tue May 12 14:10:55 2026: cwd: <D:\downloadfile\sonarqube_test>
+Tue May 12 14:10:55 2026: out-dir absolute path: <D:\downloadfile\sonarqube_test\bw-output>
+Tue May 12 14:10:55 2026: command line received: <g++ -o main main.cpp>
+Tue May 12 14:10:55 2026: initializing json file
+Tue May 12 14:10:55 2026: starting debug cycle
+Tue May 12 14:10:55 2026: process created with pid: 67260
+Tue May 12 14:10:55 2026: image path name: <C:\mingw64\bin\g++.exe>
+Tue May 12 14:10:55 2026: command line: <g++ -o main main.cpp>
+Tue May 12 14:10:55 2026: working directory: <D:\downloadfile\sonarqube_test\>
+Tue May 12 14:10:55 2026: isWow64: 0
+Tue May 12 14:10:55 2026: VirtualQueryEx 00000000000106DA
+Tue May 12 14:10:55 2026: 	Offset 1754
+Tue May 12 14:10:55 2026: 	VirtualQueryEx Base	BaseAddr: 0000000000010000	AllocationBase: 0000000000010000	AllocationProtect: 0x4	Protect: 0x4	State: 0x1000	RegionSize: 131072	Type: 0x20000
+Tue May 12 14:10:55 2026: Read environment of size 3358
+Tue May 12 14:10:55 2026: candidate file: <main.cpp>
+Tue May 12 14:10:55 2026: env0: <ACNDWPBPSLogKey=05e2e2d5362c45c6987704070f1f8c19>
+Tue May 12 14:10:55 2026: env1: <ACNDWPLARKey=850a9b937b694058a65ab1de3fffa6ea>
+Tue May 12 14:10:55 2026: env2: <ALLUSERSPROFILE=C:\ProgramData>
+Tue May 12 14:10:55 2026: env3: <APPDATA=C:\Users\Z00584XD\AppData\Roaming>
+Tue May 12 14:10:55 2026: env4: <CommonProgramFiles=C:\Program Files\Common Files>
+Tue May 12 14:10:55 2026: env5: <CommonProgramFiles(x86)=C:\Program Files (x86)\Common Files>
+Tue May 12 14:10:55 2026: env6: <CommonProgramW6432=C:\Program Files\Common Files>
+Tue May 12 14:10:55 2026: env7: <COMPUTERNAME=DINA5CG4333J5W>
+Tue May 12 14:10:55 2026: env8: <ComSpec=C:\Windows\system32\cmd.exe>
+Tue May 12 14:10:55 2026: env9: <CYGWIN=wincmdln>
+Tue May 12 14:10:55 2026: env10: <DriverData=C:\Windows\System32\Drivers\DriverData>
+Tue May 12 14:10:55 2026: env11: <HOMEDRIVE=C:>
+Tue May 12 14:10:55 2026: env12: <HOMEPATH=\Users\Z00584XD>
+Tue May 12 14:10:55 2026: env13: <JAVA_HOME=C:\Program Files\Eclipse Adoptium\jdk-21.0.3.9-hotspot>
+Tue May 12 14:10:55 2026: env14: <LOCALAPPDATA=C:\Users\Z00584XD\AppData\Local>
+Tue May 12 14:10:55 2026: env15: <LOGONSERVER=\\DINA5CG4333J5W>
+Tue May 12 14:10:55 2026: env16: <NEXTHINK=C:\Program Files\Nexthink\Collector>
+Tue May 12 14:10:55 2026: env17: <NUMBER_OF_PROCESSORS=28>
+Tue May 12 14:10:55 2026: env18: <OneDrive=C:\Users\Z00584XD\OneDrive - Siemens AG>
+Tue May 12 14:10:55 2026: env19: <OneDriveCommercial=C:\Users\Z00584XD\OneDrive - Siemens AG>
+Tue May 12 14:10:55 2026: env20: <OS=Windows_NT>
+Tue May 12 14:10:55 2026: env21: <Path=C:\Program Files\Eclipse Adoptium\jdk-21.0.3.9-hotspot\bin;C:\Program Files\Common Files\Oracle\Java\javapath;C:\Program Files (x86)\WinSCP\;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files\WindowsPowerShell\Scripts\HP.ClientScriptLibrary;C:\Program Files\Git\cmd;C:\Program Files\nodejs\;C:\Program Files\Microsoft SQL Server\Client SDK\ODBC\170\Tools\Binn\;C:\Program Files\Microsoft SQL Server\150\Tools\Binn\;C:\Program Files\dotnet\;C:\Program Files (x86)\Windows Kits\10\Windows Performance Toolkit\;C:\Program Files\Eclipse Adoptium\jdk-21.0.3.9-hotspot\bin;C:\Program Files\Eclipse Adoptium\jdk-21.0.3.9-hotspot\jre\bin;C:\build-wrapper-win-x86\build-wrapper-win-x86;C:\sonar-scanner-cli-8.0.1.6346-windows-x64\bin;C:\mingw64\bin;C:\Users\Z00584XD\AppData\Local\Programs\Python\Python312\Scripts\;C:\Users\Z00584XD\AppData\Local\Programs\Python\Python312\;C:\Users\Z00584XD\AppData\Local\Programs\Python\Python314\Scripts\;C:\Users\Z00584XD\AppData\Local\Programs\Python\Python314\;C:\Users\Z00584XD\AppData\Local\Programs\Python\Launcher\;C:\Users\Z00584XD\AppData\Local\Microsoft\WindowsApps;C:\Users\Z00584XD\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\Z00584XD\AppData\Local\Programs\Python\Python312;C:\Users\Z00584XD\AppData\Local\Programs\Python\Python312\Scripts;C:\Users\Z00584XD\AppData\Roaming\npm;>
+Tue May 12 14:10:55 2026: env22: <PATHEXT=.COM;.EXE;.BAT;.CMD;.VBS;.VBE;.JS;.JSE;.WSF;.WSH;.MSC;.CPL>
+Tue May 12 14:10:55 2026: env23: <PROCESSOR_ARCHITECTURE=AMD64>
+Tue May 12 14:10:55 2026: env24: <PROCESSOR_IDENTIFIER=Intel64 Family 6 Model 183 Stepping 1, GenuineIntel>
+Tue May 12 14:10:55 2026: env25: <PROCESSOR_LEVEL=6>
+Tue May 12 14:10:55 2026: env26: <PROCESSOR_REVISION=b701>
+Tue May 12 14:10:55 2026: env27: <ProgramData=C:\ProgramData>
+Tue May 12 14:10:55 2026: env28: <ProgramFiles=C:\Program Files>
+Tue May 12 14:10:55 2026: env29: <ProgramFiles(x86)=C:\Program Files (x86)>
+Tue May 12 14:10:55 2026: env30: <ProgramW6432=C:\Program Files>
+Tue May 12 14:10:55 2026: env31: <PSModulePath=C:\Users\Z00584XD\Documents\WindowsPowerShell\Modules;C:\Program Files\WindowsPowerShell\Modules;C:\Windows\system32\WindowsPowerShell\v1.0\Modules;C:\Program Files (x86)\Microsoft Purview Information Protection\Powershell>
+Tue May 12 14:10:55 2026: env32: <PUBLIC=C:\Users\Public>
+Tue May 12 14:10:55 2026: env33: <SESSIONNAME=Console>
+Tue May 12 14:10:55 2026: env34: <SystemDrive=C:>
+Tue May 12 14:10:55 2026: env35: <SystemRoot=C:\Windows>
+Tue May 12 14:10:55 2026: env36: <TEMP=C:\Users\Z00584XD\AppData\Local\Temp>
+Tue May 12 14:10:55 2026: env37: <TMP=C:\Users\Z00584XD\AppData\Local\Temp>
+Tue May 12 14:10:55 2026: env38: <UATDATA=C:\Windows\CCM\UATData\D9F8C395-CAB8-491d-B8AC-179A1FE1BE77>
+Tue May 12 14:10:55 2026: env39: <USERDNSDOMAIN=ad001.siemens.net>
+Tue May 12 14:10:55 2026: env40: <USERDOMAIN=AD001>
+Tue May 12 14:10:55 2026: env41: <USERDOMAIN_ROAMINGPROFILE=AD001>
+Tue May 12 14:10:55 2026: env42: <USERNAME=Z00584XD>
+Tue May 12 14:10:55 2026: env43: <USERPROFILE=C:\Users\Z00584XD>
+Tue May 12 14:10:55 2026: env44: <windir=C:\Windows>
+Tue May 12 14:10:55 2026: env45: <WSLENV=WT_SESSION:WT_PROFILE_ID:>
+Tue May 12 14:10:55 2026: env46: <WT_PROFILE_ID={61c54bbd-c2c6-5271-96e7-009a87ff44bf}>
+Tue May 12 14:10:55 2026: env47: <WT_SESSION=c96ce829-bdf8-41cf-a09c-6247fc1693bc>
+Tue May 12 14:10:55 2026: env48: <_NO_DEBUG_HEAP=1>
+Tue May 12 14:10:56 2026: process created with pid: 50708
+Tue May 12 14:10:56 2026: image path name: <C:\mingw64\bin\..\libexec\gcc\x86_64-w64-mingw32\16.1.0\cc1plus.exe>
+Tue May 12 14:10:56 2026: command line: <C:/mingw64/bin/../libexec/gcc/x86_64-w64-mingw32/16.1.0/cc1plus.exe -quiet -iprefix C:/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/ -U_REENTRANT main.cpp -quiet -dumpbase main.cpp -dumpbase-ext .cpp -mtune=core2 -march=nocona -o C:\Users\Z00584XD\AppData\Local\Temp\ccHV8I7Y.s>
+Tue May 12 14:10:56 2026: working directory: <D:\downloadfile\sonarqube_test\>
+Tue May 12 14:10:56 2026: isWow64: 0
+Tue May 12 14:10:56 2026: skipping process C:\mingw64\bin\..\libexec\gcc\x86_64-w64-mingw32\16.1.0\cc1plus.exe with pid: 50708
+Tue May 12 14:10:56 2026: process with pid 50708 exit with code: 0 (0x0)
+Tue May 12 14:10:56 2026: process created with pid: 62260
+Tue May 12 14:10:56 2026: image path name: <C:\mingw64\bin\..\lib\gcc\x86_64-w64-mingw32\16.1.0\..\..\..\..\x86_64-w64-mingw32\bin\as.exe>
+Tue May 12 14:10:56 2026: command line: <C:/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/bin/as.exe -o C:\Users\Z00584XD\AppData\Local\Temp\ccvn5Mjz.o C:\Users\Z00584XD\AppData\Local\Temp\ccHV8I7Y.s>
+Tue May 12 14:10:56 2026: working directory: <D:\downloadfile\sonarqube_test\>
+Tue May 12 14:10:56 2026: isWow64: 0
+Tue May 12 14:10:56 2026: skipping process C:\mingw64\bin\..\lib\gcc\x86_64-w64-mingw32\16.1.0\..\..\..\..\x86_64-w64-mingw32\bin\as.exe with pid: 62260
+Tue May 12 14:10:56 2026: process with pid 62260 exit with code: 0 (0x0)
+Tue May 12 14:10:56 2026: process created with pid: 47372
+Tue May 12 14:10:56 2026: image path name: <C:\mingw64\bin\..\libexec\gcc\x86_64-w64-mingw32\16.1.0\collect2.exe>
+Tue May 12 14:10:56 2026: command line: <C:/mingw64/bin/../libexec/gcc/x86_64-w64-mingw32/16.1.0/collect2.exe -plugin C:/mingw64/bin/../libexec/gcc/x86_64-w64-mingw32/16.1.0/liblto_plugin.dll -plugin-opt=C:/mingw64/bin/../libexec/gcc/x86_64-w64-mingw32/16.1.0/lto-wrapper.exe -plugin-opt=-fresolution=C:\Users\Z00584XD\AppData\Local\Temp\ccdCWOUk.res -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-ladvapi32 -plugin-opt=-pass-through=-lshell32 -plugin-opt=-pass-through=-luser32 -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-liconv -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 --sysroot=C:/buildroot/x86_64-1610-win32-seh-msvcrt-rt_v14-rev0/mingw64 -m i386pep -Bdynamic -o main.exe C:/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/crt2.o C:/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/crtbegin.o -LC:/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0 -LC:/mingw64/bin/../lib/gcc -LC:/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib -LC:/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../lib -LC:/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib -LC:/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../.. C:\Users\Z00584XD\AppData\Local\Temp\ccvn5Mjz.o -lstdc++ -lmingw32 -lgcc_s -lgcc -lmingwex -lmsvcrt -lkernel32 -ladvapi32 -lshell32 -luser32 -lkernel32 -liconv -lmingw32 -lgcc_s -lgcc -lmingwex -lmsvcrt -lkernel32 C:/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/crtend.o>
+Tue May 12 14:10:56 2026: working directory: <D:\downloadfile\sonarqube_test\>
+Tue May 12 14:10:56 2026: isWow64: 0
+Tue May 12 14:10:56 2026: skipping process C:\mingw64\bin\..\libexec\gcc\x86_64-w64-mingw32\16.1.0\collect2.exe with pid: 47372
+Tue May 12 14:10:56 2026: process created with pid: 5208
+Tue May 12 14:10:56 2026: image path name: <C:\mingw64\bin\..\lib\gcc\x86_64-w64-mingw32\16.1.0\..\..\..\..\x86_64-w64-mingw32\bin\ld.exe>
+Tue May 12 14:10:56 2026: command line: <C:/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/bin/ld.exe -plugin C:/mingw64/bin/../libexec/gcc/x86_64-w64-mingw32/16.1.0/liblto_plugin.dll -plugin-opt=C:/mingw64/bin/../libexec/gcc/x86_64-w64-mingw32/16.1.0/lto-wrapper.exe -plugin-opt=-fresolution=C:\Users\Z00584XD\AppData\Local\Temp\ccdCWOUk.res -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-ladvapi32 -plugin-opt=-pass-through=-lshell32 -plugin-opt=-pass-through=-luser32 -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-liconv -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 --sysroot=C:/buildroot/x86_64-1610-win32-seh-msvcrt-rt_v14-rev0/mingw64 -m i386pep -Bdynamic -o main.exe C:/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/crt2.o C:/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/crtbegin.o -LC:/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0 -LC:/mingw64/bin/../lib/gcc -LC:/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib -LC:/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../lib -LC:/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib -LC:/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../.. C:\Users\Z00584XD\AppData\Local\Temp\ccvn5Mjz.o -lstdc++ -lmingw32 -lgcc_s -lgcc -lmingwex -lmsvcrt -lkernel32 -ladvapi32 -lshell32 -luser32 -lkernel32 -liconv -lmingw32 -lgcc_s -lgcc -lmingwex -lmsvcrt -lkernel32 C:/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/crtend.o>
+Tue May 12 14:10:56 2026: working directory: <D:\downloadfile\sonarqube_test\>
+Tue May 12 14:10:56 2026: isWow64: 0
+Tue May 12 14:10:56 2026: skipping process C:\mingw64\bin\..\lib\gcc\x86_64-w64-mingw32\16.1.0\..\..\..\..\x86_64-w64-mingw32\bin\ld.exe with pid: 5208
+Tue May 12 14:10:57 2026: process with pid 5208 exit with code: 0 (0x0)
+Tue May 12 14:10:57 2026: process with pid 47372 exit with code: 0 (0x0)
+Tue May 12 14:10:57 2026: process with pid 67260 exit with code: 0 (0x0)
+Tue May 12 14:10:57 2026: finalizing json file
